@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>CS 5 LRP</h1>
+
+{% set root = get_section(path="_index.md") %}
+<ol>
+{% for path in root.subsections %}
+{% set sec = get_section(path=path) %}
+<li><a href="{{sec.permalink | safe}}">{{sec.title}}</a></li>
+<ol>
+    {% for page in sec.pages %}
+    <li><a href="{{page.permalink | safe}}">{{page.title}}</a></li>
+    {% endfor %}
+</ol>
+{% endfor %}
+</ol>
+
+{{section.content | safe}}
+{% endblock content %}
