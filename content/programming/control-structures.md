@@ -40,12 +40,10 @@ print("\nDid you notice everything printed?")</textarea><br />
 <label class="python-label">PYTHON CODE</label>
 <textarea id="code-2" rows="8" class="python-code">
 greeting = "Hello!"
-
 if greeting == "Hello!":
     print("Hi!")
 else:
     print("Goodbye!")
-
 print("\nDid you notice only one statement printed? It was the one that corresponded to the condition being where greeting is equal to \"Hello!\", which is true.")</textarea><br /> 
 <button type="button" onclick="runit('code-2')" class="btn btn-success">Run</button> 
 </form>
@@ -61,7 +59,6 @@ print("\nDid you notice only one statement printed? It was the one that correspo
 <label class="python-label">PYTHON CODE</label>
 <textarea id="code-3" rows="12" class="python-code">
 greeting = "What's up?"
-
 if greeting == "Hello!":
     print("Hi!")
 elif greeting == "Heyy":
@@ -70,7 +67,6 @@ elif greeting == "What's up?":
     print("Not much, you?")
 else:
     print("Goodbye!")
-
 print("\nDid you notice only one statement printed? \"Hello!\" and \"Heyy\" are not correct values for greeting, but \"What's up?\" is and so its corresponding statement actually printed.")</textarea><br /> 
 <button type="button" onclick="runit('code-3')" class="btn btn-success">Run</button> 
 </form>
@@ -93,9 +89,7 @@ print("\nDid you notice only one statement printed? \"Hello!\" and \"Heyy\" are 
 <textarea id="code-4" rows="9" class="python-code">
 # Pre-test
 # The condition goes before the loop
-
 var = 5
-
 while var > 0:
     var = var - 1
 print(var)
@@ -112,14 +106,11 @@ print("var should be 0 now")</textarea><br />
 <textarea id="code-5" rows="12" class="python-code">
 # Post-test
 # The loop goes before the condition
-
 var = 1
-
 while var > 0:
     var = var + 1
     if (var > 2): 
         break
-
 print(var)
 print("var should be 3 now")</textarea><br /> 
 <button type="button" onclick="runit('code-5')" class="btn btn-success">Run</button> 

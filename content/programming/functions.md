@@ -30,9 +30,7 @@ def my_function(name):
     return name + " is the return value and effectively exits the function."
     print("This will not be printed because the function has already returned.")
 my_function("stranger")
-
 print("-"*20)
-
 #Check the return!
 print(my_function("Pisay student"))
 print("\nDid you notice that the return value is printed when we 'print' the function call? This is because the return value is passed back to the caller, and we can choose to print it.")</textarea><br /> 

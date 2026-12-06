@@ -25,7 +25,6 @@ author="Kaiser Chan"
 def seq(n):
     if n == 0:
         return 1
-
 # testing the function
 print(seq(0))</textarea><br /> 
 <button type="button" onclick="runit('code-1')" class="btn btn-success">Run</button> 
@@ -45,7 +44,6 @@ def seq(n):
         return 1
     if n > 0:
         return 2 * seq(n-1) + n
-
 # testing the function
 print(seq(0))
 print(seq(4))
@@ -72,7 +70,6 @@ def seq(n):
         return 1
     if n > 0:
         return 2 * seq(n-1) + n
-
 # testing the function
 print(seq(0))
 print(seq(4))
@@ -137,7 +134,6 @@ def seqTwo(n):
         return 1
     else:
         return seqTwo(n-2) + seqTwo(n-1) * n
-
 # testing the function
 print(seqTwo(100))</textarea><br /> 
             <button type="button" onclick="runit('code-4')" class="btn btn-success">Run</button> 
@@ -161,7 +157,6 @@ print(seqTwo(100))</textarea><br />
 <label class="python-label">PYTHON CODE</label>
 <textarea id="code-5" class="python-code">
 data = {0: 0, 1: 1}
-
 def seqTwo(n):
     if type(n) != int:
         raise TypeError("Invalid value; must be a nonnegative integer")
@@ -170,7 +165,6 @@ def seqTwo(n):
     if not (n in data):
         data[n] = seqTwo(n-2) + seqTwo(n-1) * n
     return data[n]
-
 # testing the function
 print(seqTwo(100))</textarea><br /> 
         <button type="button" onclick="runit('code-5')" class="btn btn-success">Run</button> 
@@ -195,7 +189,6 @@ def seq(n):
         return 1
     if n > 0:
         return 2 * seq(n-1) + n
-
 # testing the function
 print(seq(9999))</textarea><br /> 
         <button type="button" onclick="runit('code-6')" class="btn btn-success">Run</button> 
