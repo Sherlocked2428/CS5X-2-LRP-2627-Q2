@@ -5,7 +5,9 @@
 
 {{ section.content | safe }}
 
+<ol>
 {% for page in section.pages %}
-<p><a href="{{page.permalink | safe}}">{{page.title}}</a></p>
+<li><a href="{{page.permalink | safe}}">{{page.title}}</a></li>
 {% endfor %}
+</ol>
 {% endblock content %}
