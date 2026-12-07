@@ -1,15 +1,37 @@
+# from https://ssg.evanchen.cc/github/
+
+name: Deploy to GitHub Pages
+
 on:
   push:
-    branches:
-      - main
-name: Build and deploy on push
+    branches: [main]
+
+permissions: {}
+
 jobs:
   build:
-    name: zbrox/zola-deploy-action
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
-    - uses: actions/checkout@master
-    - name: zbrox/zola-deploy-action
-      uses: zbrox/zola-deploy-action@master
-      env:
-        TOKEN: ${{ secrets.TOKEN }}
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build Zola + upload Pages artifact
+        uses: getzola/github-pages@435a833fd3f1edcb28d70576c89e30a6365cd8f7 # v1
+        with:
+          zola_version: v0.23.6
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
