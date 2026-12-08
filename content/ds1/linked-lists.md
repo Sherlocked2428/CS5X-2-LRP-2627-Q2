@@ -5,14 +5,14 @@ weight=1
 author="Madie Avante"
 +++
 <h1><strong>Linked Lists</strong></h1> 
-<p style = "text-align:left-align"> A \_\_linear data structure\_\_ arranged in a \_\_non-adjacent\_\_ fashion, unlike arrays </p>  
-<p style = "text-align:left-align"> Contains a \<em>\</em>head\<em>\</em> (start) and is followed by \<em>\</em>nodes\<em>\</em> that each contain data and a pointer to the next node </p>  
-<p style = "text-align:left-align"> Pros: quicker \_\_insertion and deletion\_\_, \_\_dynamic\_\_ </p>  
+<p style = "text-align:left-align"> A <u>linear data structure</u> arranged in a <u>non-adjacent</u> fashion, unlike arrays </p>  
+<p style = "text-align:left-align"> Contains a <em></em>head<em></em> (start) and is followed by <em></em>nodes<em></em> that each contain data and a pointer to the next node </p>  
+<p style = "text-align:left-align"> Pros: quicker <u>insertion and deletion</u>, <u>dynamic</u> </p>  
 <p style = "text-align:left-align"> Cons: cannot access by index, must traverse from the start </p>
 
 <h3>Node</h3>  
-<p style = "text-align:left-align"> Data: actual \<em>\</em>value\<em>\</em> stored inside the node </p>  
-<p style = "text-align:left-align"> Pointer: \<em>\</em>reference\<em>\</em> to the next node in the linked list </p>
+<p style = "text-align:left-align"> Data: actual <em></em>value<em></em> stored inside the node </p>  
+<p style = "text-align:left-align"> Pointer: <em></em>reference<em></em> to the next node in the linked list </p>
 
 <h3>Head</h3>  
 <p style = "text-align:left-align"> Points to the first node </p>  
@@ -31,7 +31,7 @@ author="Madie Avante"
 
 <h3>Doubly Linked Lists</h3>  
 <p style = "text-align:left-align"> Each node points to the next and previous nodes </p>  
-<p style = "text-align:left-align"> Can go in both directions \-\> not forced to keep moving forward </p>
+<p style = "text-align:left-align"> Can go in both directions -> not forced to keep moving forward </p>
 
 <h3>Circular Linked Lists</h3>  
 <p style = "text-align:left-align"> Tail goes back to the head </p>  
@@ -70,18 +70,18 @@ while temp is not None:
 
 <em></em><h1>Logic Flow of Simple Operations</h1><strong>  
 <h3>Inserting at the head of a singly linked list</h3>  
-<p style = "text-align:left-align"> 1\. Create \<em>\</em>newNode\<em>\</em> with data \= somedata and next \= NULL </p>  
-<p style = "text-align:left-align"> 2\. If \<em>head\</em> \== NULL, \<em>head\</em> \= \<em>\</em>newNode\<em>\</em>; else… </p>  
-<p style = "text-align:left-align"> 3\. \<em>\</em>newNode\<em>\</em> \-\> \_\_next\_\_ \= \<em>head\</em> </p>  
-<p style = "text-align:left-align"> 4\. \<em>head\</em> \= \<em>\</em>newNode\<em>\</em> </p>
+<p style = "text-align:left-align"> 1. Create <em></em>newNode<em></em> with data = somedata and next = NULL </p>  
+<p style = "text-align:left-align"> 2. If <em>head</em> == NULL, <em>head</em> = <em></em>newNode<em></em>; else… </p>  
+<p style = "text-align:left-align"> 3. <em></em>newNode<em></em> -> <u>next</u> = <em>head</em> </p>  
+<p style = "text-align:left-align"> 4. <em>head</em> = <em></em>newNode<em></em> </p>
 
 <h3>Deleting at the tail of a singly linked list</h3>  
-<p style = "text-align:left-align"> 1\. If \<em>head\</em> \== NULL, there is nothing to delete; else… </p>  
-<p style = "text-align:left-align"> 2\. If \<em>head\</em> \-\> \_\_next\_\_ \= NULL, \<em>head\</em> \= NULL; else… </p>  
-<p style = "text-align:left-align"> 3\. Create \<em>\</em>tempPointer\<em>\</em> \= \<em>head\</em> </p>  
-<p style = "text-align:left-align"> 4\. Traverse list with \<em>\</em>tempPointer\<em>\</em> \= \<em>\</em>tempPointer\<em>\</em> \-\> \_\_next\_\_ until \<em>\</em>tempPointer\<em>\</em> \-\> \_\_next\_\_ \-\> \_\_next\_\_ \= NULL </p>  
-<p style = "text-align:left-align"> 5\. \<em>\</em>tempPointer\<em>\</em> \-\> \_\_next\_\_ \= NULL </p>
+<p style = "text-align:left-align"> 1. If <em>head</em> == NULL, there is nothing to delete; else… </p>  
+<p style = "text-align:left-align"> 2. If <em>head</em> -> <u>next</u> = NULL, <em>head</em> = NULL; else… </p>  
+<p style = "text-align:left-align"> 3. Create <em></em>tempPointer<em></em> = <em>head</em> </p>  
+<p style = "text-align:left-align"> 4. Traverse list with <em></em>tempPointer<em></em> = <em></em>tempPointer<em></em> -> <u>next</u> until <em></em>tempPointer<em></em> -> <u>next</u> -> <u>next</u> = NULL </p>  
+<p style = "text-align:left-align"> 5. <em></em>tempPointer<em></em> -> <u>next</u> = NULL </p>
 
 </strong><h1>References</h1><strong>  
-<p class = "source" >" GeeksforGeeks. (2026, August 12). <em>Linked List data structure</em>. GeeksforGeeks. [https\://www\.geeksforgeeks.org/dsa/linked-list-data-structure/](https://www.geeksforgeeks.org/dsa/linked-list-data-structure/) </p>  
-<p class = "source" >" Kumar, S. (2021, October 17). <em>Linked List Operations — Insertions and Deletions</em>. Medium. [https\://medium.com/@ksaurav0211/linked-list-operations-insertions-and-deletions-d42788946132](https://medium.com/@ksaurav0211/linked-list-operations-insertions-and-deletions-d42788946132) </p>
+<p class = "source" >GeeksforGeeks. (2026, August 12). <em>Linked List data structure</em>. GeeksforGeeks. [https://www.geeksforgeeks.org/dsa/linked-list-data-structure/](https://www.geeksforgeeks.org/dsa/linked-list-data-structure/) </p>  
+<p class = "source" >Kumar, S. (2021, October 17). <em>Linked List Operations — Insertions and Deletions</em>. Medium. [https://medium.com/@ksaurav0211/linked-list-operations-insertions-and-deletions-d42788946132](https://medium.com/@ksaurav0211/linked-list-operations-insertions-and-deletions-d42788946132) </p>
